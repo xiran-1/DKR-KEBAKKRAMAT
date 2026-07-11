@@ -1,0 +1,19 @@
+# Laravel default
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+/.env
+/.env.*
+!.env.example
+/.idea
+/.vscode
+/composer.lock
+/package-lock.json
+/yarn.lock
+/.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+/.env.backup
+/.phpunit.cache
